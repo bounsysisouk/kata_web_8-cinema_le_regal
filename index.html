@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Régal - cinéma de quartier</title>
+    <!--======================================================================
+            ETAPE 4 : UN PEU DE CSS
+    ==========================================================================-->
+    <style>
+        /*---------BASE-----------*/
+       body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+        /* Largeur de contenu limitée et centrée */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        /* Couleurs cohérentes pour l'en-tête et le pied de page */
+        header, footer {
+            background-color: #37699b;
+            color: #ecf0f1;
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        footer {
+            margin-top: 30px;
+            margin-bottom: 0;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+        }
+         /* Navigation */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+        }
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        /* Titres de section */
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #bdc3c7;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        /* Mise en valeur avec <strong> */
+        strong {
+            color: #c0392b;
+        }
+         /* --- Styles pour le tableau (Étape 4) --- */
+        .table-responsive {
+            overflow-x: auto; /* Bonus A : défilement horizontal sur mobile */
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Bordures fusionnées */
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        caption {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        th, td {
+            border: 1px solid #ddd; /* Bordures fines */
+            padding: 10px 12px; /* De l'air dans les cellules */
+            text-align: left;
+        }
+
+        thead th {
+            background-color: #34495e; /* En-tête au fond coloré */
+            color: #fff;
+            font-weight: 600;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2; /* Zébrage */
+        }
+
+        tbody tr:hover {
+            background-color: #e0e0e0; /* Effet au survol */
+        }
+
+        tfoot td {
+            background-color: #f9f9f9;
+            font-weight: bold;
+        }
+         /* Image */
+        .image-cinema {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+
+
+
+
+    </style>
+  </head>
+  <body>
+    <!--======================================================
+        ÉTAPE 1 ET 2: STRUCTURE SEMANTIQUE ET CONTENU
+    ======================================================-->
+
+
+    <!---- Conteneur Principal pour centrer le contenu ---->
+    <div class="container">
+      <header>
+        <h1>Le Régal</h1>
+
+        <!---- Zone de navigation ---->
+        <nav>
+          <ul>
+            <li><a href="#le-cinema">Le cinéma</a></li>
+            <li><a href="#nos-service">Nos services</a></li>
+            <li><a href="#nous-trouver">Nous trouver</a></li>
+            <li><a href="#programme">Programme</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!---- Zone de contenu principal de la page ---->
+      <main>
+        <!---- section thematique du contenu ---->
+        <section id="le-cinema">
+          <!---- titre de niveau 2: sous section du <main> ---->
+          <h2>Le cinéma</h2>
+          <p>
+            Bienvenue au <strong>Le Régal</strong>, votre cinéma de quartier
+            depuis plus de 50 ans. Nous sommes fiers de vous proposer une
+            programmation éclectique, allant des grands classiques du cinéma aux
+            dernières nouveautés, dans une ambiance chaleureuse et conviviale.
+          </p>
+          <p>
+            Notre salle principale, équipée d'un écran géant et d'un son Dolby
+            Atmos, vous offre une expérience immersive inoubliable. Que vous
+            soyez un cinéphile averti ou simplement à la recherche d'un moment
+            de détente,
+            <strong>Le Régal</strong> est l'endroit idéal pour partager votre
+            passion du 7ème art.
+          </p>
+        </section>
+        <!----- Section "Nos services" ----->
+        <section id="nos-services">
+          <h2>Nos services</h2>
+          <!---- liste non ordonnée: l'ordre n'a pas d'importance ---->
+          <ul>
+            <li>Projection numérique 4K et son Dolby Atmos</li>
+            <li>Confiserie et boissons fraîches</li>
+            <li>Cartes d'abonnement et tarifs reduits</li>
+            <li>Soirées thématique et avant premières</li>
+          </ul>
+          <h3>Réservation en trois étapes</h3>
+          <p>Pour reserver votre place, suivez ces trois etapes simples</p>
+          <!----- liste ordonnée: els etapes ont un ordre chronologique ----->
+          <ol>
+            <li>
+              Choisissez la sceance qui vous intéresse dans notre programme
+            </li>
+            <li>
+              Rendez-vous sur notre billettrerie en ligne ou à l'accueil du
+              cinéma
+            </li>
+            <li>
+              Rendez-vous 15 minutes avant le debut de la scéance avec votre
+              billet
+            </li>
+          </ol>
+        </section>
+
+        <!-----Section "Nous trouver" ---->
+        <section id="nous-trouver">
+          <h2>Nous trouver</h2>
+          <!---- <address> balise sémantique réservé au coordonnées de contacts  ---->
+          <address>
+            12 rue du Cinéma<br />
+            75000 Paris<br />
+            <a href="mailto:contact@leregal-cinema.fr"
+              >contact@leregal-cinema.fr</a
+            >
+          </address>
+          <p>
+            <!-- Lien externe : target="_blank" ouvre un nouvel onglet,
+                         rel="noopener noreferrer" sont deux valeurs de l'attribut "rel" qui renforcent 
+                         la securité et la confidentialité lorsque qu'un lien s'ouvre dans un nouvel
+                         onglet. -->
+            <a
+              href="https://www.allocine.fr"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Retrouvez-nous aussi sur AlloCiné
+            </a>
+          </p>
+          <!-- 
+                <img> : Attribut alt obligatoire et descriptif.
+                Il décrit l'image pour les lecteurs d'écran et s'affiche
+                si l'image ne charge pas.
+                -->
+          <img
+            src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&q=80"
+            alt="Façade illuminée du cinéma Le Régal avec son enseigne néon"
+            class="image-cinema"
+          />
+        </section>
+
+    <!--==================================================================
+                    ETAPE 3: LE TABLEAU
+    =======================================================================-->
+
+        <!--- Section "Programme" ---->
+        <section id="programme">
+          <h2>Programme de la semaine</h2>
+          <!--- Bonus A: Conteneur avec overflow-x: auto 
+            pour permettre le defilement horizontale sur petit écran--->
+          <div class="table-responsive">
+            <!--- <table> : Utilisé uniquement pour des données tabulaire (relation lignes/colonnes) --->
+            <table>
+              <!--- <caption> : Titre du tableau, important pour l'accessibilité (lu par les lecteur d'ecran) --->
+              <caption>
+                Programme de la semaine
+              </caption>
+              <!-- <thead> : En-tête de sous colonnes (th scope="col") -->
+              <thead>
+                <tr>
+                  <th scope="col">Film</th>
+                  <th scope="col">jour</th>
+                  <th scope="col">Horaire</th>
+                  <th scope="col">Salle</th>
+                  <th scope="col">Version</th>
+                </tr>
+              </thead>
+              <!-- <tbody> : Corps du tableau avec les données -->
+              <tbody>
+                <tr>
+                  <td>Les Quatres Filles du docteur March</td>
+                  <td>Vendredi</td>
+                  <td>Grande salle</td>
+                  <td>VF</td>
+                </tr>
+                <tr>
+                  <td>Portrait de la jeune fille en feu</td>
+                  <!-- Bonus c fusion des cellule identique avec rowspan -->
+                  <td rowspan="2">Samedi</td>
+                  <td>16h30</td>
+                  <td>Petite salle</td>
+                  <td>VF</td>
+                </tr>
+                <tr>
+                  <td>Hidden Figures</td>
+                <!-- Pas de cellule Jour : fusionnée avec rowspan ci dessus -->
+                  <td>20h00</td>
+                  <td rowspan="2">Grande salle</td>
+                  <td>VOST</td>
+                </tr>
+                <tr>
+                  <td>Le Voyage de Chihiro</td>
+                  <td>Dimanche</td>
+                  <td>14h00</td>
+                <!--Pas de cellule Salle : fusionnée avec rowspan ci dessus -->
+                  <td>VF</td>
+                </tr>
+              </tbody>
+              <!------------- Pied du tableau --------------->
+              <tfoot>
+                <tr>
+                    <!--- attribut colspan ="" pour fusionner horizontalement une celulle sur plusieurs colonnes --->
+                    <td colspan="5">4 sceance cette semaine</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+      </main>
+      <!---- pied de page ---->
+      <footer>
+        <p>&copy; 2026 le Régal - cinema de quartier. tous droits reservés</p>
+      </footer>
+    </div>
+  </body>
+</html>
