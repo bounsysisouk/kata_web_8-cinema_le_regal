@@ -8,7 +8,7 @@
             ETAPE 4 : UN PEU DE CSS
     ==========================================================================-->
     <style>
-        /*---------BASE-----------*/
+        /*------ Base --------*/
        body {
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
             line-height: 1.6;
@@ -116,6 +116,46 @@
             background-color: #f9f9f9;
             font-weight: bold;
         }
+        /* Bonus B : Formulaire de réservation */
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        legend {
+            font-weight: bold;
+            color: #2c3e50;
+            padding: 0 10px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        button {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button:hover {
+            background-color: #34495e;
+        }
          /* Image */
         .image-cinema {
             max-width: 100%;
@@ -124,16 +164,12 @@
             margin: 15px 0;
         }
 
-
-
-
     </style>
   </head>
   <body>
     <!--======================================================
         ÉTAPE 1 ET 2: STRUCTURE SEMANTIQUE ET CONTENU
     ======================================================-->
-
 
     <!---- Conteneur Principal pour centrer le contenu ---->
     <div class="container">
@@ -232,7 +268,7 @@
                 -->
           <img
             src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&q=80"
-            alt="Façade illuminée du cinéma Le Régal avec son enseigne néon"
+            alt="salle de cinéma avec spectateur assis dans des fauteuils rouge "
             class="image-cinema"
           />
         </section>
@@ -304,6 +340,41 @@
             </table>
           </div>
         </section>
+
+        <!---- Bonus B: formulaire de réservation ---->
+        <section id="reservation">
+            <h2>Reserver une place</h2>
+
+            <form action="#" methode="post">
+                <fieldset>
+                    <legend>Vos informations</legend>
+                        <div class="form-group">
+                            <label for="nom">Nom :</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email :</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="seance">Séance :</label>
+                            <select id="seance" name="seance" required>
+                                <option value="">-- Choisissez une séance --</option>
+                                <option value="1">Vendredi 18h00 - Les Quatre Filles du docteur March</option>
+                                <option value="2">Samedi 16h30 - Portrait de la jeune fille en feu</option>
+                                <option value="3">Samedi 20h00 - Hidden Figures</option>
+                                <option value="4">Dimanche 14h00 - Le Voyage de Chihiro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="places">Nombre de places :</label>
+                            <input type="number" id="places" name="places" min="1" max="10" value="1" required>
+                        </div>
+                        <button type="submit">Réserver</button>
+                    
+                </fieldset>
+            </form>
+        </section>
       </main>
       <!---- pied de page ---->
       <footer>
@@ -312,3 +383,27 @@
     </div>
   </body>
 </html>
+
+<!--============================================================
+    LA QUESTION DE FIN
+================================================================
+Quand utilise-t-on un <table>, et quand ne faut-il surtout pas ?
+
+MDN est explicite : <table> sert uniquement aux données tabulaire 
+des information qui s'organise naturellemnt en ligne et en colonnes.
+c'est a dire des informations dont la significationdepend de leur position
+en ligne et en colone (ex: programme cinema, resultat sportif, comparatif de prix.)
+
+Quand ne faut-il surtout pas l'utiliser ? 
+Il ne faut jamais utiliser un<table> pour construire la mise en 
+page d'un site (placement de l'en-tête, des colonnes de contenu, 
+du pied de page, etc.). Cette pratique est obsolète depuis l'avènement 
+du CSS et pose de graves problèmes d'accessibilité : 
+les lecteurs d'écran interprètent mal ces tableaux de mise en page, 
+ce qui rend la navigation confuse pour les personnes malvoyantes.
+
+En résumé, un tableau doit servir à présenter des données, 
+jamais à dessiner la structure visuelle d'une page.
+    
+===================================================================-->
+
