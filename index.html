@@ -1,103 +1,188 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Le Régal - cinéma de quartier</title>
-</head>
-<body>
+  </head>
+  <body>
+    <!--======================================================
+        ÉTAPE 1 ET 2: STRUCTURE SEMANTIQUE ET CONTENU
+    ======================================================-->
+
     <!---- Conteneur Principal pour centrer le contenu ---->
     <div class="container">
-        <header>
-            <h1>Le Régal</h1>
+      <header>
+        <h1>Le Régal</h1>
 
-            <!---- Zone de navigation ---->
-            <nav>
-                <ul>
-                    <li><a href="#le-cinema">Le cinéma</a></li>
-                    <li><a href="#nos-service">Nos services</a></li>
-                    <li><a href="#nous-trouver">Nous trouver</a></li>
-                    <li><a href="#programme">Programme</a></li>
-                    <li><a href="#reservation">Reservation</a></li>
-                </ul>
-            </nav>
-        </header>
+        <!---- Zone de navigation ---->
+        <nav>
+          <ul>
+            <li><a href="#le-cinema">Le cinéma</a></li>
+            <li><a href="#nos-service">Nos services</a></li>
+            <li><a href="#nous-trouver">Nous trouver</a></li>
+            <li><a href="#programme">Programme</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+          </ul>
+        </nav>
+      </header>
 
-        <!---- Zone de contenu principal de la page ---->
-        <main>
-            <!---- section thematique du contenu ---->
-            <section id="le-cinema">
-                <!---- titre de niveau 2: sous section du <main> ---->
-                <h2>Le cinéma</h2>
-                <p>
-                    Bienvenue au <strong>Le Régal</strong>, 
-                    votre cinéma de quartier depuis plus de 50 ans. 
-                    Nous sommes fiers de vous proposer une programmation éclectique, 
-                    allant des grands classiques 
-                    du cinéma aux dernières nouveautés, 
-                    dans une ambiance chaleureuse et conviviale.
-                </p>
-                <p>
-                    Notre salle principale, équipée d'un écran géant et d'un son Dolby Atmos, 
-                    vous offre une expérience immersive inoubliable. Que vous soyez 
-                    un cinéphile averti ou simplement à la recherche d'un moment de détente, 
-                    <strong>Le Régal</strong> est l'endroit idéal pour partager votre passion du 7ème art. 
-                </p>
-            </section>
-            <!----- Section "Nos services" ----->
-            <section id="nos-services">
-                <h2>Nos services</h2>
-                <!---- liste non ordonnée: l'ordre n'a pas d'importance ---->
-                <ul>
-                    <li>Projection numérique 4K et son Dolby Atmos</li>
-                    <li>Confiserie et boissons fraîches</li>
-                    <li>Cartes d'abonnement et tarifs reduits</li>
-                    <li>Soirées thématique et avant premières</li>
-                </ul>
-                <p>Pour reserver votre place, suivez ces trois etapes simples</p>
-                <!----- liste ordonnée: els etapes ont un ordre chronologique ----->
-                <ol>
-                    <li>Choisissez la sceance qui vous intéresse dans notre programme</li>
-                    <li>Rendez-vous sur notre billettrerie en ligne ou à l'accueil du cinéma</li>
-                    <li>Rendez-vous 15 minutes avant le debut de la scéance avec votre billet</li>
-                </ol>
-            </section>
+      <!---- Zone de contenu principal de la page ---->
+      <main>
+        <!---- section thematique du contenu ---->
+        <section id="le-cinema">
+          <!---- titre de niveau 2: sous section du <main> ---->
+          <h2>Le cinéma</h2>
+          <p>
+            Bienvenue au <strong>Le Régal</strong>, votre cinéma de quartier
+            depuis plus de 50 ans. Nous sommes fiers de vous proposer une
+            programmation éclectique, allant des grands classiques du cinéma aux
+            dernières nouveautés, dans une ambiance chaleureuse et conviviale.
+          </p>
+          <p>
+            Notre salle principale, équipée d'un écran géant et d'un son Dolby
+            Atmos, vous offre une expérience immersive inoubliable. Que vous
+            soyez un cinéphile averti ou simplement à la recherche d'un moment
+            de détente,
+            <strong>Le Régal</strong> est l'endroit idéal pour partager votre
+            passion du 7ème art.
+          </p>
+        </section>
+        <!----- Section "Nos services" ----->
+        <section id="nos-services">
+          <h2>Nos services</h2>
+          <!---- liste non ordonnée: l'ordre n'a pas d'importance ---->
+          <ul>
+            <li>Projection numérique 4K et son Dolby Atmos</li>
+            <li>Confiserie et boissons fraîches</li>
+            <li>Cartes d'abonnement et tarifs reduits</li>
+            <li>Soirées thématique et avant premières</li>
+          </ul>
+          <h3>Réservation en trois étapes</h3>
+          <p>Pour reserver votre place, suivez ces trois etapes simples</p>
+          <!----- liste ordonnée: els etapes ont un ordre chronologique ----->
+          <ol>
+            <li>
+              Choisissez la sceance qui vous intéresse dans notre programme
+            </li>
+            <li>
+              Rendez-vous sur notre billettrerie en ligne ou à l'accueil du
+              cinéma
+            </li>
+            <li>
+              Rendez-vous 15 minutes avant le debut de la scéance avec votre
+              billet
+            </li>
+          </ol>
+        </section>
 
-            <!-----Section "Nous trouver" ---->
-            <section id="nous-trouver">
-                <h2>Nous trouver</h2>
-                <!---- <address> balise sémantique réservé au coordonnées de contacts  ---->
-                <address>
-                    12 rue du Cinéma<br>
-                    75000 Paris<br>
-                    <a href="mailto:contact@leregal-cinema.fr">contact@leregal-cinema.fr</a>
-                </address>
-                <p>
-                    <!-- Lien externe : target="_blank" ouvre un nouvel onglet,
+        <!-----Section "Nous trouver" ---->
+        <section id="nous-trouver">
+          <h2>Nous trouver</h2>
+          <!---- <address> balise sémantique réservé au coordonnées de contacts  ---->
+          <address>
+            12 rue du Cinéma<br />
+            75000 Paris<br />
+            <a href="mailto:contact@leregal-cinema.fr"
+              >contact@leregal-cinema.fr</a
+            >
+          </address>
+          <p>
+            <!-- Lien externe : target="_blank" ouvre un nouvel onglet,
                          rel="noopener noreferrer" sont deux valeurs de l'attribut "rel" qui renforcent 
                          la securité et la confidentialité lorsque qu'un lien s'ouvre dans un nouvel
                          onglet. -->
-                    <a href="https://www.allocine.fr" target="_blank" rel="noopener noreferrer">
-                        Retrouvez-nous aussi sur AlloCiné
-                    </a>
-                </p>
-                <!-- 
+            <a
+              href="https://www.allocine.fr"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Retrouvez-nous aussi sur AlloCiné
+            </a>
+          </p>
+          <!-- 
                 <img> : Attribut alt obligatoire et descriptif.
                 Il décrit l'image pour les lecteurs d'écran et s'affiche
                 si l'image ne charge pas.
                 -->
-                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&q=80" 
-                     alt="Façade illuminée du cinéma Le Régal avec son enseigne néon" 
-                     class="image-cinema">
-            </section>
+          <img
+            src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&q=80"
+            alt="Façade illuminée du cinéma Le Régal avec son enseigne néon"
+            class="image-cinema"
+          />
+        </section>
 
-        </main>
-        <!---- pied de page ---->
-        <footer>
-            <p>&copy; 2026 le Régal - cinema de quartier. tous droits reservés</p>
-        </footer>
+        <!--==================================================================
+                    ETAPE 3: LE TABLEAU
+=======================================================================-->
 
+        <!--- Section "Programme" ---->
+        <section id="programme">
+          <h2>Programme de la semaine</h2>
+          <!--- Bonus A: Conteneur avec overflow-x: auto 
+            pour permettre le defilement horizontale sur petit écran--->
+          <div class="table-responsive">
+            <!--- <table> : Utilisé uniquement pour des données tabulaire (relation lignes/colonnes) --->
+            <table>
+              <!--- <caption> : Titre du tableau, important pour l'accessibilité (lu par les lecteur d'ecran) --->
+              <caption>
+                Programme de la semaine
+              </caption>
+              <!-- <thead> : En-tête de sous colonnes (th scope="col") -->
+              <thead>
+                <tr>
+                  <th scope="col">Film</th>
+                  <th scope="col">jour</th>
+                  <th scope="col">Horaire</th>
+                  <th scope="col">Salle</th>
+                  <th scope="col">Version</th>
+                </tr>
+              </thead>
+              <!-- <tbody> : Corps du tableau avec les données -->
+              <tbody>
+                <tr>
+                  <td>Les Quatres Filles du docteur March</td>
+                  <td>Vendredi</td>
+                  <td>Grande salle</td>
+                  <td>VF</td>
+                </tr>
+                <tr>
+                  <td>Portrait de la jeune fille en feu</td>
+                  <td rowspan="2">Samedi</td>
+                  <td>16h30</td>
+                  <td>Petite salle</td>
+                  <td>VF</td>
+                </tr>
+                <tr>
+                  <td>Hidden Figures</td>
+                <!-- Pas de cellule Jour : fusionnée avec rowspan ci dessus -->
+                  <td>20h00</td>
+                  <td rowspan="2">Grande salle</td>
+                  <td>VOST</td>
+                </tr>
+                <tr>
+                  <td>Le Voyage de Chihiro</td>
+                  <td>Dimanche</td>
+                  <td>14h00</td>
+                <!--Pas de cellule Salle : fusionnée avec rowspan ci dessus -->
+                  <td>VF</td>
+                </tr>
+              </tbody>
+              <!------------- Pied du tableau --------------->
+              <tfoot>
+                <tr>
+                    <!--- attribut colspan ="" pour fusionner horizontalement une celulle sur plusieurs colonnes --->
+                    <td colspan="5">4 sceance cette semaine</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+      </main>
+      <!---- pied de page ---->
+      <footer>
+        <p>&copy; 2026 le Régal - cinema de quartier. tous droits reservés</p>
+      </footer>
     </div>
-    
-</body>
+  </body>
 </html>
